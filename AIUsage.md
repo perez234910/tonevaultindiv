@@ -1,0 +1,5 @@
+| Date | Tool | What I asked for | What I kept or changed | How I checked it |
+| --- | --- | --- | --- | --- |
+| Nov 30, 2026 | Cursor (Grok) | Used Cursor to scaffold the CDN React boilerplate, MVVM file structure, and guitar seed data based on my three-table SQL schema and architectural specifications (computed availability, four UI states, and hash routing with search and category query parameters). 
+
+I enforced the database constraints by restricting RLS and grants strictly to products, isolated the availabilityFromStock logic inside the List ViewModel, and wrote original views and CSS without referencing or importing the group Next.js repository. Afterward, I executed the SQL in my Supabase project, populated my local gitignored config.js, and verified the live application across Home, Vault, valid/invalid IDs, rest/v1/products network requests, empty search results, broken URL error/retry handling, and disabled states for sold-out SG items, before capturing the required DevTools screenshots, recording the 90-second walkthrough, and tagging ia-b-v1.0
